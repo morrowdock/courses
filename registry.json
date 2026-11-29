@@ -28,11 +28,17 @@
       ],
       "licence": "CC-BY-SA-4.0",
       "path": "courses/git-course-v1/1.0.0-draft/course.json",
-      "status": "draft",
+      "status": "withdrawn",
       "reviewedAt": null,
       "reviewers": {
         "aiChecks": [],
         "humanApprover": null
+      },
+      "withdrawal": {
+        "by": "Collin Craig",
+        "reason": "Withheld from the active catalog pending independent and maintainer review.",
+        "at": "2026-11-29T17:52:02Z",
+        "previousStatus": "draft"
       }
     },
     {
@@ -45,11 +51,17 @@
       ],
       "licence": "CC-BY-SA-4.0",
       "path": "courses/cg-foundations-v1/1.0.0-draft/course.json",
-      "status": "draft",
+      "status": "withdrawn",
       "reviewedAt": null,
       "reviewers": {
         "aiChecks": [],
         "humanApprover": null
+      },
+      "withdrawal": {
+        "by": "Collin Craig",
+        "reason": "Withheld from the active catalog pending independent and maintainer review.",
+        "at": "2026-11-29T17:52:02Z",
+        "previousStatus": "draft"
       }
     }
   ]

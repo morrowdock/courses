@@ -1,6 +1,6 @@
 # First open courses: format-v1 drafts
 
-Status: proposed public courses; structural and review checks do not confer approval.
+Status: withdrawn from the active catalog pending independent and maintainer review. The manifests and content remain available in this repository.
 Checked: 2026-11-14 UTC.
 Source baseline: `cc40e0a6315a9f86d21496f268b34aa8547786d3` (owner-authorized private source).
 Format authority: [open course v1](FORMAT.md), schema and shared validator from `format-v1-and-review-20261114`.
@@ -10,7 +10,7 @@ Format authority: [open course v1](FORMAT.md), schema and shared validator from 
 | Git Lab | [course.json](../courses/git-course-v1/1.0.0-draft/course.json) | 6 | 29 tasks | 1 exercise with an unresolved-origin password-like example; 1 export-withheld capstone |
 | Code Gym foundations | [course.json](../courses/cg-foundations-v1/1.0.0-draft/course.json) | 6 | 96 activities | 0 |
 
-Both versions are `1.0.0-draft`, language `en`, licence `CC-BY-SA-4.0`. Creator: `{ "displayName": "Collin Craig" }`. Both review records remain `draft`, with null reviewedAt/humanApprover and empty aiChecks. No external review receipts or human approval are fabricated. The original synthetic demo registry entry remains present.
+Both versions are `1.0.0-draft`, language `en`, licence `CC-BY-SA-4.0`. Creator: `{ "displayName": "Collin Craig" }`. Both review records are `withdrawn` from their previous `draft` status, with null reviewedAt/humanApprover and empty aiChecks. No external review receipts or human approval are fabricated. The original synthetic demo registry entry remains present.
 
 ## Learner boundary and review corrections
 
@@ -44,11 +44,11 @@ Run the shared validator and complete test suite using the repository's pinned d
 
 The full public repository now contains three open-format manifests and four bundles, including the unchanged legacy demo. Course-specific tests check the 12 lessons, 125 activities, eight media assets, answer boundary, declared input alternatives, rich Parsons preservation, recorded-answer conversion, provenance coverage and the real-Git recovery correction. The PR records actual command results at its head.
 
-The 2026-11-17 revision replays the public Git and Python content locally; results and every content-review finding are recorded in [the disposition](reviews/course-draft-fixes-20261117.md). These implementation checks are not approval receipts. NOT RUN: private author-host suites, native/device/player acceptance and owner approval. **Owner approval is required before any status change or announcement.**
+The 2026-11-17 revision replays the public Git and Python content locally; results and every content-review finding are recorded in [the disposition](reviews/course-draft-fixes-20261117.md). These implementation checks are not approval receipts. NOT RUN: private author-host suites, native/device/player acceptance and owner approval. Collin Craig authorized this withdrawal. The withdrawal PR records the decision and requires maintainer review before merge.
 
 ## Regenerating the public drafts
 
-Verified workflow for the 2026-11-17 correction branch: edit the admitted JSON files under each course's `attachments/`, then run `nice -n 10 python3 tools/export_drafts.py`. This repository-owned tool rebuilds `bundle.json`, format-v1 activity wrappers, answer checks, bundle pins and media hashes/sizes using public files only. It never changes review status. There are no other public export outputs.
+Verified workflow for the 2026-11-17 correction branch: edit the admitted JSON files under each course's `attachments/`, then run `nice -n 10 python3 tools/export_drafts.py`. This repository-owned tool rebuilds `bundle.json`, format-v1 activity wrappers, answer checks, bundle pins and media hashes/sizes using public files only. It only regenerates entries whose current status is draft and never changes review status. There are no other public export outputs.
 
 Format v1 has no structured checkpoint field. The exporter includes checkpoint questions, their 1-based frame numbers, variable names, stack depth when specified, and choices in each trace prompt; reference answers live in the explanation. `expectedTrace` contains readable frame observations. Multiple-choice predictions ask for a choice number and store that number in `expected`; each option has a labelled, indented block so multiline output stays unambiguous. The rich learner attachments retain structured frames and checkpoints for a future player.
 

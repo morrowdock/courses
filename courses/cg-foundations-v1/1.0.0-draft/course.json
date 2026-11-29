@@ -4105,11 +4105,17 @@
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "withdrawn",
     "reviewedAt": null,
     "reviewers": {
       "aiChecks": [],
       "humanApprover": null
+    },
+    "withdrawal": {
+      "by": "Collin Craig",
+      "reason": "Withheld from the active catalog pending independent and maintainer review.",
+      "at": "2026-11-29T17:52:02Z",
+      "previousStatus": "draft"
     }
   }
 }

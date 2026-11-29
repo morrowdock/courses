@@ -4,6 +4,10 @@ All notable changes to this project are documented here, following [Keep a Chang
 
 ## [Unreleased]
 
+### Changed
+
+- Withdraw Git Lab and Code Gym foundations from the active catalog pending review.
+
 Implementation work dated 2026-11-14.
 
 ### Added

@@ -33,7 +33,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "e8d6c72cdfd4606bc5ebe147248e2d1590e498dc2dd96dcd2a8d3a5923a2f48f"
+      "sha256": "24248d32cf1cecd2e2ae50a7b63322b57776e9ff12c936be5a4b965ec61599b8"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -65,7 +65,7 @@
     },
     {
       "path": "QUALITY.md",
-      "sha256": "fd4308da056921bc2eddfed0406f0a55fe8d9b43cec43859abfd743318decfdf"
+      "sha256": "10022bdb753acacb1ccde4bb9c1611da469e3e0cf04db7ca73aa8e4ec0fb60bf"
     },
     {
       "path": "README.md",
@@ -117,7 +117,7 @@
     },
     {
       "path": "courses/cg-foundations-v1/1.0.0-draft/course.json",
-      "sha256": "e24b473715ab6649a50aea404975ebb5e8d63fa6d0f11b8b4f95d0648e9dc75c"
+      "sha256": "b2953edcaebca3925749fac017e2dd1f9a3c10bf79baebcd02d637a22b9a52e9"
     },
     {
       "path": "courses/demo/1.0.0/attachments/counting.txt",
@@ -141,7 +141,7 @@
     },
     {
       "path": "courses/git-course-v1/1.0.0-draft/course.json",
-      "sha256": "a9bafb6281824b8901d6afb92c173084e7c757e73a4e96ead3436ed0e48adf07"
+      "sha256": "8086498f3f8427f880bdddf24aa3e04b3b48bcecea5b944c5c525ba8d8e56d4f"
     },
     {
       "path": "demo/bundle.json",
@@ -153,7 +153,7 @@
     },
     {
       "path": "docs/FIRST-OPEN-COURSES.md",
-      "sha256": "080d7f5379f965c689c73d9ca9b465e9a9807ad2c0e82b36b3a5eee5f8d0d4e9"
+      "sha256": "eb090035dfdb00111c12f4b511b9f865a2ab4eebf85194164cdb4e1b58e26a43"
     },
     {
       "path": "docs/FORMAT.md",
@@ -177,7 +177,7 @@
     },
     {
       "path": "registry.json",
-      "sha256": "f6c15daa4c23705e0ea56fb7319a1328fe079e4c081e641aa07a2707c7fb17c2"
+      "sha256": "106d009686e6994bb23ce07d6e6befc3626e2915d616d1aeaa3e11e9ec578ceb"
     },
     {
       "path": "requirements.txt",
@@ -221,7 +221,7 @@
     },
     {
       "path": "tests/test_open_courses.py",
-      "sha256": "7ce0d0235c7fda8649c58b09bd7ae0f21dd3553f6a16380bc09870d53a72e27c"
+      "sha256": "effd31f19f32efd05d61a7f09f3232442084eb40e27c7e05b600c063fac0a412"
     },
     {
       "path": "tests/test_secrets.py",

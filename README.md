@@ -2,11 +2,11 @@
 
 Morrowdock is an open learning studio where anyone can learn and teach anything. Creators can submit courses to a catalog that credits them. Content is platform-neutral for iPad, iPhone, Mac and Apple TV; optional activity input metadata declares touch, pointer, keyboard and remote-only support.
 
-**As of 2026-11-14:** Stage 1+2 provides an open course v1 format, a registry, submission/review documentation and Linux CI checks. This is an early preview, not a stable tooling release or a public app launch. The catalog contains three draft entries: the synthetic demo, Git Lab and Code Gym foundations. Both owner-authored courses are drafts, with human review pending. No course has completed independent AI fact-checks and human approval. App ingestion, hosted course downloads, Apple UI/device acceptance and App Store/public-launch work are pending.
+**As of 2026-11-14:** Stage 1+2 provides an open course v1 format, a registry, submission/review documentation and Linux CI checks. This is an early preview, not a stable tooling release or a public app launch. Only the synthetic demo is active in the catalog. Both owner-authored courses, Git Lab and Code Gym foundations, are withdrawn pending independent and maintainer review. No course has completed independent AI fact-checks and human approval. App ingestion, hosted course downloads, Apple UI/device acceptance and App Store/public-launch work are pending.
 
 ## Format and catalog
 
-[FORMAT.md](docs/FORMAT.md) defines the [JSON Schemas](schema/), versioning, creator credits, provenance, lessons, steps, activities, answer checks and hashed media. The new manifest wraps the existing Swift `CourseBundle` without changing its wire format. Private app compatibility is not asserted. [registry.json](registry.json) lists all three draft entries. The [synthetic demo manifest](courses/demo/1.0.0/course.json) illustrates all five activity kinds; Git Lab and Code Gym foundations await human review. Remote URLs plus SHA-256 are accepted as draft proposals, with no CI downloads.
+[FORMAT.md](docs/FORMAT.md) defines the [JSON Schemas](schema/), versioning, creator credits, provenance, lessons, steps, activities, answer checks and hashed media. The new manifest wraps the existing Swift `CourseBundle` without changing its wire format. Private app compatibility is not asserted. [registry.json](registry.json) lists the active demo and the two withdrawn courses. The [synthetic demo manifest](courses/demo/1.0.0/course.json) illustrates all five activity kinds; Git Lab and Code Gym foundations await human review. Remote URLs plus SHA-256 are accepted as draft proposals, with no CI downloads.
 
 ## Validate locally
 
@@ -31,4 +31,4 @@ Course content defaults to CC BY-SA 4.0 ([LICENSE](LICENSE)); individual course 
 
 Public contact, Code of Conduct concerns and privacy/deletion requests: [hello@morrowdock.app](mailto:hello@morrowdock.app). For vulnerability reporting, see [SECURITY.md](SECURITY.md).
 
-The first owner-authored course drafts are [Git Lab and Code Gym foundations](docs/FIRST-OPEN-COURSES.md): 12 lessons, 29 Git tasks and 96 Code Gym activities, by Collin Craig under CC-BY-SA-4.0. Both remain draft with empty review receipts. Owner approval is required before any status change or announcement.
+The first owner-authored course drafts are [Git Lab and Code Gym foundations](docs/FIRST-OPEN-COURSES.md): 12 lessons, 29 Git tasks and 96 Code Gym activities, by Collin Craig under CC-BY-SA-4.0. Both are withdrawn with empty review receipts. Only the synthetic demo is active. Owner approval is required before any status change or announcement.
